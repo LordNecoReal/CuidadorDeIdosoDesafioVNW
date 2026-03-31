@@ -2,22 +2,15 @@
 
 ## 📌 Sobre o Projeto
 
-**Zela Cidade** é uma API RESTful desenvolvida para registrar e gerenciar ocorrências urbanas
+**HealthTech (Cuidadores de Idosos)** é uma API RESTful desenvolvida para registrar e gerenciar cadastro de pacientes idosos 
 
-Com ela, é possível reportar problemas como:
+Com ela, é possível visualizar:
 
-- 🕳️ Buracos
-- 💡 Iluminação Pública
-- 🗑️ Lixo
-- 💧 Vazamentos
+- Dados de paciente
 
 A API permite realizar operações completas de CRUD (Create, Read, Update e Delete).
 
-## 📸 Captura de Tela
 
-<img
-    src="./screenshot.png"
-    alt="Captura de Tela (Zela Cidade)"
 />
 
 ## 🚀 Tecnologias Utilizadas
@@ -52,9 +45,9 @@ Siga os passos abaixo para rodar a aplicação localmente:
 1. **Clone esse repositório:**
 
    ```
-   git clone https://github.com/jonatasoliveiradasilva/zela-cidade
+   git clone https://github.com/LordNecoReal/CuidadorDeIdosoDesafioVNW.git
 
-   cd zela-cidade
+   cd cuidador-idoso
    ```
 
 2. **Instale as dependências:**
@@ -75,7 +68,7 @@ Siga os passos abaixo para rodar a aplicação localmente:
 O banco de dados é criado automaticamente ao inicar o projeto
 
 ```
-database.db
+idosos.db
 ```
 
 ## 📋 Estrutura da Tabela (incidentes)
@@ -85,14 +78,14 @@ database.db
 | id               | Idenficador único         |
 | nome             | Nome do(a) Paciente       |
 | idade            | Idade do(a) Paciente      |
-| genero        | Detalhes do incidente     |
-| numero_emergencia       | Baixa, Média ou Alta      |
-| endereco | Quem registrou            |
-| profissao    | Data do registro          |
-| dias    | Hora do registro          |
-| descricao | Status (Padrão: Pendente) |
-| Medicamentos|
-| Alergia
+| genero           | Sexo do(a) paciente       |
+| numero_emergencia| Contato de alguem de confiança |
+| endereco         | Local de moraria          |
+| profissao        | Ultimo local que trabalhou     |
+| dias             | Dias que presta serviço        |
+| descricao        | Informações do(a) Paciente     |
+| Medicamentos     | Remedios usados           |
+| Alergia          | Informações sobre alergias     |
 
 ## 🔗 Endpoints
 
@@ -104,36 +97,36 @@ GET /
 
 Retorna uma página HTML com informações da API
 
-### 📄 Listar incidentes
+### 📄 Listar Idosos
 
 ```
-GET /incidentes
+GET /idosos
 ```
 
-### 🔍 Buscar incidente (id)
+### 🔍 Buscar idosos (id)
 
 ```
-GET /incidentes/:id
+GET /idosos/:id
 ```
 
-Ex: <code>/incidentes/1</code>
+Ex: <code>/idosos/1</code>
 
-### ➕ Criar incidente
-
-```
-POST /incidentes
-```
-
-### ✏️ Atualizar incidente
+### ➕ Criar cadastro de paciente
 
 ```
-PUT /incidentes/:id
+POST /Idosos
 ```
 
-### ❌ Deletar incidente
+### ✏️ Atualizar cadastro de paciente
 
 ```
-DELETE /incidentes/:id
+PUT /idosos/:id
+```
+
+### ❌ Deletar cadastro de paciente
+
+```
+DELETE /idosos/:id
 ```
 
 ## 🔐 Segurança
